@@ -46,7 +46,7 @@
     "@types/node": "^26.6.6",
     "concurrently": "^10.0.7",
     "nodemon": "^3.1.14",
-    "tsc-alias": "^1.9.10",
+    "tsc-alias": "^1.9.12",
     "typescript": "^7.0.2"
   }
 }
